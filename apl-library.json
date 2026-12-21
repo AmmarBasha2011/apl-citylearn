@@ -1,0 +1,20 @@
+{
+  "name": "citylearn",
+  "package": "citylearn",
+  "version": "1.0.0",
+  "title": "مكتبة citylearn للغة APL",
+  "description": "مكتبة citylearn للغة APL. كلمات عربية للغة APL تلف حزمة citylearn.",
+  "entry": "citylearn_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "citylearn"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "citylearn"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-citylearn"
+}
